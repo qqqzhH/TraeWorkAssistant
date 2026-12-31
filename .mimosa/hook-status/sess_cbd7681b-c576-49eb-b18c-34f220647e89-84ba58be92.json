@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "mimosa-hook-status/v1",
+  "recordedAt": "2026-12-31T07:18:23.186Z",
+  "sessionId": "sess_cbd7681b-c576-49eb-b18c-34f220647e89",
+  "event": "PostToolUse",
+  "toolName": "Edit",
+  "file": "crates/aiwork-core/src/api_server/payload.rs",
+  "outcome": "clear",
+  "coverage": "complete",
+  "findingCount": 0,
+  "durationMs": 16,
+  "hostState": "hook_complete",
+  "reportHint": ".mimosa/reports/"
+}

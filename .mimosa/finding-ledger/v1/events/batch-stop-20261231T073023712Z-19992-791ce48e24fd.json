@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "mimosa-finding-ledger-batch/v1",
+  "batchId": "stop-20261231T073023712Z-19992-791ce48e24fd",
+  "runId": "20261231T073023712Z-19992-791ce48e24fd",
+  "runStatus": "completed",
+  "coverage": {
+    "status": "complete",
+    "reasons": []
+  },
+  "source": {
+    "component": "zcode-hook",
+    "operationId": "Stop"
+  },
+  "revision": "a6c9452a551edc4a2664836d0c37c0bfbcc7fb7d",
+  "diffHash": "d3ed584e90dd71405732ecdac65af960f2b87961296f05a8aee2cb28293bc2fc",
+  "rulesVersion": "unavailable",
+  "sessionHash": "84ba58be9265a6c3f05e08d0cd02a62109d2351da6fd8c8645b73ecf38db5573",
+  "reportRef": ".mimosa/reports/task-review-sess_cbd7681b-c576-49eb-b18c-34f220647e89-20261231T073023712Z-19992-791ce48e24fd.json",
+  "events": [],
+  "observedFindingIds": [],
+  "verifiedFiles": [
+    {
+      "file": "crates/aiwork-core/src/api_server/payload.rs",
+      "direct": "complete",
+      "projectContext": "partial"
+    }
+  ],
+  "recordedAt": "2026-12-31T07:30:24.259Z"
+}
